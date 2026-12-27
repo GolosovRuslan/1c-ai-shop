@@ -246,6 +246,8 @@
 		<ChildObjects>
 			<Language>Русский</Language>
 			<Catalog>Товары</Catalog>
+			<Document>ПоступлениеТоваров</Document>
+			<AccumulationRegister>ОстаткиТоваров</AccumulationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
